@@ -24,4 +24,11 @@ func main() {
 	default:
     	fmt.Println("Hari biasa")
 	}
+
+	////////////////////////////////////////////
+
+	for i := 0; i < 5; i++ {
+    fmt.Println(i)
+}
+
 }
